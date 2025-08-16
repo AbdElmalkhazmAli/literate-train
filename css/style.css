@@ -1,0 +1,34 @@
+.backgaran{
+    width: 100%;
+    height: 100vh;
+    background-image: url(../images/bg-02-free-img.jpg);
+    background-position: center;
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 0.1);
+}
+.overlay{
+        background-color: rgba(0, 0, 0, 0.5);
+    height: 100%;
+}
+.text-home{
+    width: 33.3%;
+    padding-top: 100px;
+    padding-left: 50px;
+    padding-right: 50px;
+
+        background-image: url(../images/bg-09-free-img.jpg);
+                background-color: rgba(0, 0, 0, 0.5);
+    height: 100%;
+}
+.text-img{
+
+    padding-right: 50px;
+
+}
+.h-home{
+    
+}
+.h-home button{
+    margin-left: 100%;
+    
+}
